@@ -1,0 +1,27 @@
+.env
+.venv/
+venv/
+__pycache__/
+
+# Secrets and credentials
+.env
+.streamlit/secrets.toml
+
+# Python environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs and temporary files
+*.log
+.pytest_cache/
+.mypy_cache/
+.DS_Store

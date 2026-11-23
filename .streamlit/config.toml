@@ -1,0 +1,17 @@
+# Read by `streamlit run` from the project folder.
+
+[client]
+# Exceptions go to the server log only; the browser never sees tracebacks,
+# file paths or SQL.
+showErrorDetails = "none"
+# No unaudited CSV download / copy on tables: exports go through Reports,
+# which records every one in the audit log.
+disableDataExport = true
+
+[server]
+enableXsrfProtection = true
+enableCORS = true
+runOnSave = false
+
+[browser]
+gatherUsageStats = false
